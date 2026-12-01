@@ -1,0 +1,149 @@
+<!doctype html>
+<html lang="tr">
+<head>
+  <meta charset="utf-8">
+  <title>YapıRota 72 Saatlik Proje Teslim Durumu</title>
+  <style>
+    @page { size: A4; margin: 18mm; }
+    body { font-family: Arial, sans-serif; color: #1e293b; line-height: 1.45; font-size: 11.5pt; }
+    h1 { color: #17365d; border-bottom: 3px solid #f4a62a; padding-bottom: 8px; }
+    h2 { color: #17365d; margin-top: 22px; }
+    h3 { color: #2872b8; margin-top: 14px; }
+    .box { border: 1px solid #d8e0ea; border-radius: 8px; padding: 12px 16px; margin: 10px 0; break-inside: avoid; }
+    .done { border-left: 5px solid #27885f; }
+    .pending { border-left: 5px solid #d97706; }
+    table { border-collapse: collapse; width: 100%; margin: 8px 0 14px; }
+    th, td { border: 1px solid #d8e0ea; padding: 7px 8px; text-align: left; vertical-align: top; }
+    th { background: #17365d; color: white; }
+    .small { color: #64748b; font-size: 9.5pt; }
+    ul { margin-top: 5px; }
+    li { margin: 3px 0; }
+  </style>
+</head>
+<body>
+  <h1>YapıRota — 72 Saatlik Proje Teslim Durumu</h1>
+  <p class="small">Hazırlanma tarihi: 01.12.2026 · Demirtaş Yapı Market değerlendirme projesi</p>
+
+  <div class="box">
+    <strong>Bu belge kapsamı:</strong> 72 saatlik proje dokümanında beklenen yazılım ve pazarlama işlerinin tamamlanma durumunu; tamamlananları, canlı doğrulama bekleyenleri ve henüz yapılamayanları açıklar.
+  </div>
+
+  <h2>1. Kapsam ve Genel Durum</h2>
+  <p>Yazılım, veri aktarımı, cari hesap, stok, sipariş/fatura/tahsilat, patron paneli, PWA/mobil uygulama kaynakları ve pazarlama çıktılarının büyük bölümü hazırlanmıştır. Gerçek domain, HTTPS, GİB entegratör doğrulaması, canlı TCMB erişimi, harcanmayacak reklam hesapları ve gerçek ölçüm kimlikleri hesap/hosting bilgisi gerektirdiği için tamamlanmadı olarak raporlanmıştır.</p>
+
+  <h2>2. Tamamlanan Yazılım İşleri</h2>
+  <div class="box done">
+    <ul>
+      <li><strong>Altyapı ve güvenlik:</strong> PHP 8, MySQL, PDO ve hazırlıklı sorgular; oturum yönetimi; CSRF koruması; parola hash'i; 4 kullanıcı rolü ve sunucu tarafı yetki kontrolü.</li>
+      <li><strong>İşlem kaydı:</strong> Kullanıcı, işlem türü, tablo, kayıt, eski/yeni değerler, IP adresi ve işlem zamanı kayıtları için audit altyapısı.</li>
+      <li><strong>Cari hesaplar:</strong> Müşteri/tedarikçi kartları, cari arama, filtreleme, hareket ekleme, cari hesap detayları ve ekstre görünümü.</li>
+      <li><strong>Cari ekstre ve PDF:</strong> Tarih aralığıyla ekstre filtreleme, açılış/bitiş bakiyesi ve tarayıcıdan Yazdır/PDF kaydet özelliği.</li>
+      <li><strong>Yaşlandırma raporu:</strong> 0–30, 31–60, 61–90 ve 90+ gün dilimleri için rapor altyapısı.</li>
+      <li><strong>Stok ve depolar:</strong> İki depo, depo bazlı hareketler, depolar arası transfer, geriye dönük stok hareketi ve kritik stok raporu.</li>
+      <li><strong>Sipariş yönetimi:</strong> Müşteri seçimi, sipariş satırı, satır iskonto, genel iskonto ve karışık KDV hesaplama.</li>
+      <li><strong>Risk limiti:</strong> Cari bakiyesi ve yeni sipariş toplamı risk limitini aşarsa patron onayına düşme akışı.</li>
+      <li><strong>Kısmi sevk ve fatura:</strong> Aynı siparişin farklı tarihlerde sevki; sevk miktarına göre stok düşüşü.</li>
+      <li><strong>Fatura cari etkisi:</strong> Fatura kesildiğinde müşterinin cari hesabını borçlandırma ve fatura hareketi kaydı.</li>
+      <li><strong>Tahsilat:</strong> Nakit, havale/EFT, kredi kartı ve çek tahsilat kayıtları.</li>
+      <li><strong>Çek takibi:</strong> Çekler bekleyen statüsünde tutulur, karşılandığında cari hesabı kapatan ödeme hareketi oluşturulur.</li>
+      <li><strong>UBL-TR temel XML:</strong> Kesilen faturalar için UBL-TR benzeri XML indirme çıktısı.</li>
+      <li><strong>Eski veri aktarımı:</strong> 312 cari ve 498 ürün kaynak satırı staging katmanına alınmış; kaynak anahtarlarıyla idempotent aktarım hazırlanmıştır.</li>
+      <li><strong>Aktarım raporu:</strong> Aktarılan, düzeltilen ve manuel incelemeye kalan satırlar için rapor sayfası.</li>
+      <li><strong>Mükerrer kayıt kontrolü:</strong> Cari kod/VKN, stok kodu/barkod üzerinden otomatik birleştirme yapılmaz.</li>
+      <li><strong>Ürün yönetimi:</strong> Ürün arama, alış/satış fiyatı, KDV, kritik stok ve barkod bilgisi yönetimi.</li>
+      <li><strong>Kullanıcı yönetimi:</strong> Kullanıcı oluşturma, aktif/pasif durum ve rol atama ekranı.</li>
+      <li><strong>Depo yönetimi:</strong> Depo kodu, depo adı ve adresi yönetimi.</li>
+      <li><strong>Patron paneli:</strong> Bugünkü satış, tahsilat, vadesi geçen alacak, 30 günlük tahmini nakit akışı ve ürün bazlı brüt kâr metrikleri.</li>
+      <li><strong>TCMB kuru ekranı:</strong> EUR/USD için TCMB servisinden kur okuma helper'ı ve bağlantı hatası halinde güvenli durum gösterimi.</li>
+      <li><strong>Salt okunur yapay zekâ asistanı:</strong> Borçlu cari ve çimento satışı gibi veri sorgularını cevaplar; kayıt değiştirme veya silme işlemi yapmaz.</li>
+      <li><strong>Mobil PWA:</strong> Manifest, service worker, çevrimdışı sipariş kuyruğu ve otomatik eş zamanlama altyapısı.</li>
+      <li><strong>Android uygulaması:</strong> Flutter mobil proje kaynakları ve release APK oluşturulmuştur.</li>
+      <li><strong>Otomatik testler:</strong> Satır iskonto, %20, %10 ve %1 KDV, satır toplamı için PHP testleri; Flutter widget testleri ve kaynak analizi.</li>
+    </ul>
+  </div>
+
+  <h2>3. Tamamlanan Pazarlama İşleri</h2>
+  <div class="box done">
+    <ul>
+      <li>YapıRota ürün adı ve tek cümlelik konumlandırma.</li>
+      <li>En az 3 gerçek rakip için rakip analizi ve konumlandırma.</li>
+      <li>SEO odaklı tanıtım sitesi, başlık, açıklama ve yapılandırılmış yazılım bilgisi.</li>
+      <li>Üç paketli fiyat tablosu ve demo talep formu.</li>
+      <li>Google Ads anahtar kelime ve negatif kelime listesi.</li>
+      <li>15.000 TL aylık reklam bütçesi dağılımı, tahmini tıklama maliyeti ve demo hedefi kurgusu.</li>
+      <li>Meta ve LinkedIn hedef kitle, kreatif fikir ve bütçe planı.</li>
+      <li>30 günlük sosyal medya içerik takvimi.</li>
+      <li>5 adet SVG sosyal medya tasarımı.</li>
+      <li>LinkedIn carousel için HTML ve PDF çıktısı.</li>
+      <li>30 saniyelik ürün demo MP4 videosu.</li>
+      <li>Tek sayfalık HTML/PDF broşür.</li>
+      <li>Demo davet e-posta taslağı.</li>
+      <li>İlk 3 ay demo sayısı, demodan satış oranı ve CAC hedefleri.</li>
+      <li>GA4 ve Meta Pixel kurulum talimatları.</li>
+    </ul>
+  </div>
+
+  <h2>4. Tamamlanmamış veya Canlı Doğrulama Bekleyen İşler</h2>
+  <div class="box pending">
+    <table>
+      <thead>
+        <tr><th>Madde</th><th>Durum</th><th>Gerekli sonraki işlem</th></tr>
+      </thead>
+      <tbody>
+        <tr><td>Canlı HTTPS sistemi</td><td>Bekliyor</td><td>Kiralanmış alan adı, SSL sertifikası ve gerçek hosting/VPS kurulumu.</td></tr>
+        <tr><td>Tanıtım sitesi canlı yayın</td><td>Hazır, canlı değil</td><td>Hosting alanına dosyaları yükleyip canlı alan adı bağlamak.</td></tr>
+        <tr><td>Android APK mağaza dağıtımı</td><td>APK hazır</td><td>Gerçek imzalı mağaza/AAB paketi ve Play Store yönlendirmesi.</td></tr>
+        <tr><td>Mobil fiziksel cihaz testi</td><td>Kaynak/test hazır</td><td>Gerçek Android cihazında oturum, çevrimdışı sipariş ve senkronizasyon testi.</td></tr>
+        <tr><td>TCMB canlı kur doğrulaması</td><td>Helper hazır</td><td>Canlı sunucuda ağ/SSL erişimini doğrulamak.</td></tr>
+        <tr><td>GİB UBL-TR doğrulaması</td><td>Temel XML hazır</td><td>GİB/XSD ve entegratör onayına göre XML alanlarını doğrulamak.</td></tr>
+        <tr><td>LLM API asistanı</td><td>Yerel salt okunur asistan hazır</td><td>Ücretsiz veya ücretli API anahtarı ve sağlayıcı bağlamak; kullanıcı testlerini yapmak.</td></tr>
+        <tr><td>GA4 ve Meta Pixel</td><td>Kurulum talimatı hazır</td><td>Gerçek Measurement ID ve Pixel kimliklerini tanımlamak.</td></tr>
+        <tr><td>Google Ads kampanyası</td><td>Kurgu hazır</td><td>Kampanya hesabı oluşturmak ve gerçekten bütçe harcamadan yapılandırmak.</td></tr>
+        <tr><td>Meta/LinkedIn kampanyaları</td><td>Kurgu hazır</td><td>İşletme hesapları, reklam hesapları ve kreatif yüklemelerini yapmak.</td></tr>
+        <tr><td>Gerçek demo ekran kaydı</td><td>Senaryo/video temel materyali hazır</td><td>Canlı sistem üzerinde 5 dakikalık ekran kaydı çekmek.</td></tr>
+        <tr><td>GitHub CI/CD</td><td>Yerel repo hazır</td><td>GitHub Actions workflow ve canlı deployment sırlarını tanımlamak.</td></tr>
+        <tr><td>Kapsamlı uçtan uca test</td><td>Kısmi test hazır</td><td>Staging canlı ortamında tam rol, sipariş, stok, fatura, tahsilat ve aktarım testleri.</td></tr>
+        <tr><td>Gerçek müşteri referansı</td><td>Hazırlanmadı</td><td>Demo firma/müşteriden izin ve sonuç kanıtı almak.</td></tr>
+      </tbody>
+    </table>
+  </div>
+
+  <h2>5. Veri Aktarım Durumu</h2>
+  <div class="box pending">
+    <ul>
+      <li>Kaynak Excel dosyası değiştirilmemiş; staging tablosunda korunmaktadır.</li>
+      <li>312 cari kaynak satırı incelenmiştir.</li>
+      <li>498 ürün kaynak satırı incelenmiştir.</li>
+      <li>150 aktif cari ve 355 ürün üretim tablolarında görünür durumdadır.</li>
+      <li>659 stok hareketi bulunur; manuel incelemeye ayrılan satırlar otomatik olarak birleştirilmemiştir.</li>
+      <li>Cari kodu, VKN/TCKN, stok kodu veya barkod tekrarı olan satırlar ayrı satır olarak korunur.</li>
+      <li>Belirsiz tarih, tutar, döviz, e-posta ve negatif stok hücreleri tahmin edilmeden manuel incelemeye ayrılmıştır.</li>
+    </ul>
+  </div>
+
+  <h2>6. Teslim Dosyaları ve Kaynak Yapısı</h2>
+  <table>
+    <thead><tr><th>Dosya/alan</th><th>Açıklama</th></tr></thead>
+    <tbody>
+      <tr><td>README.md</td><td>Kurulum, mimari, varsayım ve tamamlanmamış alanlar.</td></tr>
+      <tr><td>TESLIM_RAPORU.md</td><td>Teknik teslim durum özeti.</td></tr>
+      <tr><td>MAIL_TESLIM.md</td><td>E-posta kullanıma hazır teslim metni.</td></tr>
+      <tr><td>database/demirtas_staging_import.sql</td><td>Staging aktarım SQL'i.</td></tr>
+      <tr><td>database/demirtas_core_additions.sql</td><td>Sipariş/fatura/tahsilat ve audit tabloları.</td></tr>
+      <tr><td>pazarlama/YapiRota-Saha.apk</td><td>Android release APK.</td></tr>
+      <tr><td>pazarlama/YapiRota-Brosur.pdf</td><td>Tek sayfalık PDF broşür.</td></tr>
+      <tr><td>pazarlama/YapiRota-LinkedIn-Carousel.pdf</td><td>LinkedIn carousel PDF.</td></tr>
+      <tr><td>pazarlama/YapiRota-Demo-30sn.mp4</td><td>30 saniyelik demo video.</td></tr>
+      <tr><td>pazarlama/30-gun-icerik.csv</td><td>30 günlük sosyal medya takvimi.</td></tr>
+      <tr><td>pazarlama/tasarim-1.svg ile tasarim-5.svg</td><td>5 sosyal medya tasarımı.</td></tr>
+    </tbody>
+  </table>
+
+  <h2>7. Yapay Zekâ Kullanım Beyanı</h2>
+  <div class="box">
+    <p>Bu proje sırasında Copilot SDK/VS Code AI kullanılmıştır. Yapay zekâ araçları; kod inceleme ve düzenleme, SQL/PHP/PDF/HTML içerik üretimi, hata tespiti, test komutları, pazarlama metni, içerik takvimi, sunum ve teslim raporu hazırlanmasında kullanılmıştır.</p>
+  </div>
+
+  <p class="small">Bu belge, mevcut yerel geliştirme ve test ortamı esas alınarak hazırlanmıştır.</p>
+</body>
+</html>
