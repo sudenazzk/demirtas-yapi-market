@@ -11,6 +11,17 @@ Demirtaş Yapı Market değerlendirme projesindeki yazılım ve pazarlama çalı
 **GitHub deposu:** https://github.com/sudenazzk/demirtas-yapi-market  
 **Canlı sistem / tanıtım adresi:** Yerel XAMPP ortamında erişilebilir; gerçek domain/HTTPS canlı yayın bilgisi henüz bulunmuyor.
 
+### Deneme kullanıcıları
+
+| Rol | Kullanıcı adı | Parola |
+|---|---|---|
+| Patron | `patron.demo` | `Patron12345!` |
+| Muhasebe | `muhasebe.demo` | `Muhasebe12345!` |
+| Depo | `depo.demo` | `Depo123456!` |
+| Satışçı | `satisci.demo` | `Satisci12345!` |
+
+Lokal giriş adresi: `http://127.0.0.1/demirtas-yapi-market/login.php`
+
 ### Yazılım — başlık durumu
 
 Tamamlanan veya büyük ölçüde tamamlanan modüller:
