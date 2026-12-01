@@ -26,11 +26,11 @@ Tarih: 01.12.2026
 - Pazarlama stratejisi, rakip analizi, konumlandırma, bütçe ve hedef dosyası hazırlandı.
 
 ## Tamamlanmayan / Koşullu
-- Mobil offline APK alınmadı.
-- Gerçek HTTPS, GitHub, hosting, GA4 kimliği, Meta Pixel kimliği ve TCMB API canlı entegrasyonu ortam/anahtar gerektirir.
+- Gerçek HTTPS alan adı, GitHub remote push, GA4 kimliği, Meta Pixel kimliği ve TCMB canlı sunucu erişimi hesap/domain gerektirir.
+- Yerel Git deposu oluşturuldu; GitHub remote hesabı/erişim daveti verilmediği için uzak push yapılmadı.
 - TCMB ağ erişimi bu test ortamında başarısız oldu; canlı sunucuda kur erişimi doğrulanmalı.
 - UBL-TR XML yapısı temel GİB alanlarıyla üretiliyor; entegratör doğrulama/teslimi yapılmadı.
-- Patron nakit akışı, AI asistanı ve tam otomatik patron paneli tamamlanmadı.
+- Gerçek mobil fiziksel cihaz oturum testi ve HTTPS üzerinde APK kullanım testi canlı adres gerektirir.
 
 ## Riskler
 - Mevcut MySQL servisi bu oturumda çalışmadığı için canlı sunucu testi yapılamadı.
