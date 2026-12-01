@@ -1,0 +1,7 @@
+config/database.local.php
+*.log
+vendor/
+yapirota_mobile/build/
+yapirota_mobile/.dart_tool/
+yapirota_mobile/.flutter-plugins*
+yapirota_mobile/.packages

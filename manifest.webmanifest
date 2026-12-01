@@ -1,0 +1,17 @@
+{
+  "name": "YapıRota",
+  "short_name": "YapıRota",
+  "description": "Yapı market saha satış ve stok takip sistemi",
+  "start_url": "./mobile-siparis.php",
+  "display": "standalone",
+  "background_color": "#f3f5f9",
+  "theme_color": "#17365d",
+  "icons": [
+    {
+      "src": "./assets/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}

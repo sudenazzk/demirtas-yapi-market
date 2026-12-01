@@ -1,0 +1,31 @@
+gun,kanal,konu,metin,cta
+1,LinkedIn,Yapı markette kaybolan sipariş,Yapı marketlerde sipariş WhatsApp'ta kaybolabiliyor. Siparişi kayıtlı hale getiren süreç nasıl kurulmalı?,Demo talep edin
+2,Instagram,Stok farkı,Depodaki miktar ile sistemdeki miktar tutmuyorsa sorun sayımda değil süreçte olabilir.,Ücretsiz ön analiz
+3,LinkedIn,Risk limiti,Borcunu ödemeyen müşteriye mal verilmemeli. Risk limiti ve patron onayı nasıl otomatikleşir?,15 dakikalık demo
+4,Instagram,Kısmi sevk,100 torbalık siparişin 60'ı bugün sevkedilebilir. Gerisi açık kalır ve faturalanabilir.,Demo izleyin
+5,Facebook,Depo transferi,İki depo arasındaki hareketler tek transfer kaydıyla tutarlı olmalı.,Daha fazla bilgi
+6,LinkedIn,Vadesi geçmiş alacak,Vadesi geçen alacakları tek ekranda 0-30,31-60,61-90 ve 90+ gün olarak görmek mümkün.,Alacak raporunu görün
+7,Instagram,Çek takip,Çeklerin vadesi ve nakit akışı tahmini elle tutulmaz.,Çekleri takip edin
+8,LinkedIn,Karışık KDV,Satışta farklı KDV oranları aynı faturada doğru hesaplanmalı.,Teknik demo
+9,Facebook,Saha satış,Saha satışçı müşteriyi ve bakiyesini görebilmeli; internet yokken sipariş kuyruğa alınmalı.,Mobil saha demo
+10,Instagram,Excel aktarımı,Eski Excel veri aktarımında belirsiz satırlar tahmin edilmez.,Veri aktarım raporu
+11,LinkedIn,Patron paneli,Patron her akşam ne satıldı, ne tahsil edildi ve önümüzdeki nakit ne girecek görmeli.,Patron paneli demo
+12,Facebook,Tedarikçi Euro,Euro'lu tedarikçi bakiyesi ve günlük TCMB kuru otomatik nasıl hesaplanır?,Dövizli cari demo
+13,Instagram,Ürün birimleri,Torba-kg ve ton-kg dönüşümü doğru yapılmalı.,Birim dönüşüm demo
+14,LinkedIn,Satışçı sorumluluğu,Satışçı yetkisinde sadece sipariş ve cari görünümü olmalı.,Rol demo
+15,Facebook,Veri güvenliği,Parola,CSRF ve işlem kaydı işletmede temel gerekliliklerdir.,Güvenlik demo
+16,Instagram,Stok sayımı,Depodaki fiili stokla sistem tutmadığı sürece satış riski büyür.,Stok kontrolü
+17,LinkedIn,Fatura proses,Satış siparişinden irsaliyeye ve faturaya uçtan uç iz sürülebilir süreç.,Proses demo
+18,Facebook,Offline operasyon,İnternet kesildiğinde sipariş kaybolmaz; idempotent senkronizasyon yapılır.,Mobil demo
+19,Instagram,Cari ekstre,Cari ekstre PDF olarak müşteriye gönderilebilir olmalı.,Ekstre örneği
+20,LinkedIn,ERP satış,Diğer yapı marketlerine ürün olarak satılabilen modüler yapı?,YapıRota'yı inceleyin
+21,Facebook,KDV,Satır iskontosu ve genel iskonto KDV hesaplarına farklı işlem yapılır.,Hesaplama örneği
+22,Instagram,Depo kritik stok,Kritik stoktan önce uyarı almalısınız.,Kritik stok raporu
+23,LinkedIn,Vade analizi,Banka nakitini beklemek yerine açık faturaları önceden planlayın.,Nakit akış demo
+24,Facebook,Cari risk,Konkordato veya ödeme riski notları satış kararlarını yönlendirmeli.,Risk demo
+25,Instagram,Yatırım dönüşü,WhatsApp sipariş hatalarını ve stok farkını azaltmanın hesaplanabilir katkısı vardır.,ROI analizi
+26,LinkedIn,Canlı demo,Gerçek işletme ekranlarında 15 dakikalık uygulamalı demo.,Randevu alın
+27,Facebook,Paketler,Küçük işletmeden çok depolu zincir yapıya uygun paketler.,Paketleri görün
+28,Instagram,Müşteri hikayesi,Eski Excel dosyasının güvenli staging aktarımı nasıl yapılır?,Referans çözümü
+29,LinkedIn,Kararsız olunan konu,Doğru ERP seçiminde ürün uyumu ve canlı destek kriterleri önemlidir.,Danışalım
+30,Facebook,Son çağrı,Bu ay YapıRota demo taleplerini açtık. İlk kuruluma katılmak için iletişime geçin.,Demo talep et
